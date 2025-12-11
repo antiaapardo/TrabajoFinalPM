@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <item
+        android:id="@+id/menu_nueva"
+        android:icon="@android:drawable/ic_menu_add"
+        android:title="Nueva incidencia"
+        app:showAsAction="ifRoom" />
+
+
+    <item
+        android:id="@+id/menu_lista"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Mis incidencias"
+        app:showAsAction="ifRoom" />
+
+
+    <item
+        android:id="@+id/menu_mas"
+        android:icon="@android:drawable/ic_menu_more"
+        android:title="Más opciones"
+        app:showAsAction="always">
+
+        <menu>
+
+            <item
+                android:id="@+id/menu_estadisticas"
+                android:icon="@android:drawable/ic_menu_info_details"
+                android:title="Estadísticas" />
+
+
+            <item
+                android:id="@+id/menu_configuracion"
+                android:icon="@android:drawable/ic_menu_preferences"
+                android:title="Configuración" />
+
+
+            <item
+                android:id="@+id/menu_acerca_de"
+                android:icon="@android:drawable/ic_menu_help"
+                android:title="Acerca de" />
+        </menu>
+    </item>
+
+</menu>

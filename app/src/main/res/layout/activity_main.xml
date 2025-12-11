@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/ayuntamiento"
+    tools:context=".MainActivity">
+
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#4CAF50"
+        app:titleTextColor="#FFFFFF"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light" />
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+
+        <Button
+            android:id="@+id/btnNueva"
+            android:layout_width="0dp"
+            android:layout_height="55dp"
+            android:text="@string/nueva_incidencia"
+            android:backgroundTint="#AAFFFFFF"
+            android:textColor="#000000"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/btnIncidencias"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintHorizontal_chainStyle="spread"
+            android:layout_margin="16dp"/>
+
+
+        <Button
+            android:id="@+id/btnIncidencias"
+            android:layout_width="0dp"
+            android:layout_height="55dp"
+            android:text="@string/mis_incidencias"
+            android:backgroundTint="#AAFFFFFF"
+            android:textColor="#000000"
+            app:layout_constraintStart_toEndOf="@id/btnNueva"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:layout_margin="16dp"/>
+
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/fabNuevaIncidencia"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="24dp"
+            android:contentDescription="Nueva incidencia"
+            android:src="@android:drawable/ic_menu_add"
+            app:backgroundTint="#4CAF50"
+            app:tint="#FFFFFF"
+            app:elevation="8dp"
+            app:layout_constraintBottom_toTopOf="@id/btnNueva"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</LinearLayout>

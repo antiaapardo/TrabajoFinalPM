@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TrabajoFinalPM</string>
+
+    <!-- Pantallas principales -->
+    <string name="nueva_incidencia">Nueva incidencia</string>
+    <string name="mis_incidencias">Mis incidencias</string>
+    <string name="detalles_incidencia">Detalles de incidencia</string>
+    <string name="inicio">Inicio</string>
+
+    <!-- Botones -->
+    <string name="guardar">Guardar</string>
+    <string name="volver">Volver</string>
+    <string name="marcar_resuelta">Marcar como resuelta</string>
+    <string name="cerrar">Cerrar</string>
+
+    <!-- Menú opciones -->
+    <string name="estadisticas">Estadísticas</string>
+    <string name="configuracion">Configuración</string>
+    <string name="acerca_de">Acerca de</string>
+
+    <!-- Estados -->
+    <string name="pendiente">Pendiente</string>
+    <string name="en_proceso">En proceso</string>
+    <string name="resuelta">Resuelta</string>
+
+    <!-- Tipos de incidencia -->
+    <string name="vial">Vial</string>
+    <string name="luminoso">Luminoso</string>
+    <string name="basuras">Basuras</string>
+    <string name="aguas">Aguas</string>
+    <string name="otros">Otros</string>
+
+    <!-- Placeholders/etiquetas -->
+    <string name="direccion">Dirección</string>
+    <string name="descripcion">Descripción</string>
+    <string name="tipo">Tipo</string>
+    <string name="estado">Estado</string>
+    <string name="fecha">Fecha</string>
+
+    <!-- Mensajes -->
+    <string name="incidencia_registrada">Incidencia registrada correctamente</string>
+    <string name="incidencia_resuelta">Incidencia marcada como resuelta</string>
+    <string name="campo_obligatorio">Este campo es obligatorio</string>
+    <string name="selecciona_tipo">Selecciona un tipo</string>
+
+</resources>
